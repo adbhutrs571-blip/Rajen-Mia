@@ -1,0 +1,8 @@
+{
+  "name": "Remix RAJ BOOKING ULTRA",
+  "description": "Global Super App — One Phone. One App. Your Entire Digital World.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
